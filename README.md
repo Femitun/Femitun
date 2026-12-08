@@ -2,7 +2,6 @@
 
 I am a final-year Computer Engineering student passionate about backend development, AI engineering, and building robust, secure systems. 
 
-- 🔭 I’m currently an intern at **Focus Group**, working on building enterprise web applications.
 - 🌱 I’m constantly exploring **AI Engineering**, specifically Retrieval-Augmented Generation (RAG) and Natural Language Processing.
 - 🏗️ I’m currently building a full-stack e-commerce application using the PERN stack.
 - 💼 Previously, I gained valuable experience in Technology Risk Consulting, focusing on IAM frameworks, system controls, and cloud security.
